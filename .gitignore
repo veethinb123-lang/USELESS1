@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local SQLite database
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
+
+# Local environment and editor files
+.env
+backend/.secret_key
+.vscode/
+.idea/
